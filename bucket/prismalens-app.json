@@ -1,13 +1,13 @@
 {
-  "version": "0.5.7",
+  "version": "0.5.8",
   "description": "Desktop app for PrismaLens: investigates a firing alert with your coding agent",
   "homepage": "https://prismalens.io",
   "license": "Apache-2.0",
-  "notes": "PrismaLens isn't code-signed yet. If Windows SmartScreen stops it, choose More info, then Run anyway. Smart App Control, where it is on, blocks unsigned apps with no override; use pl up in a browser there. The pl command is a separate manifest: scoop install prismalens/prismalens",
+  "notes": "PrismaLens isn't code-signed yet. If Windows SmartScreen stops it, choose More info, then Run anyway. Smart App Control, where it is on, blocks unsigned apps with no override, so the PrismaLens app can't open there until it is signed (#697). The pl command is a separate manifest: scoop install prismalens/prismalens",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/prismalens/prismalens/releases/download/v0.5.7/PrismaLens-Windows-X64-unsigned.zip",
-      "hash": "b071542f5d0af154d2da76e45c66bed0e0b102211ac9a85457638e4ffd9c210a",
+      "url": "https://github.com/prismalens/prismalens/releases/download/v0.5.8/PrismaLens-Windows-X64-unsigned.zip",
+      "hash": "94836c98d9b06e5ef8d448ef021b7c5e19d5d47413c434d49ac371e52e6b7e49",
       "extract_dir": "win-unpacked"
     }
   },

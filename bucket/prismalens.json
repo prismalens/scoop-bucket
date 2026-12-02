@@ -1,13 +1,13 @@
 {
-  "version": "0.5.7",
+  "version": "0.5.8",
   "description": "Investigates a firing alert with your coding agent and returns ordered evidence",
   "homepage": "https://prismalens.io",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/prismalens/prismalens/releases/download/v0.5.7/prismalens-0.5.7-win32-x64.zip",
-      "hash": "2b68197fd5e0c4142aa94f344793f666cbca7649fe7480eaf3c440eb68b0dc02",
-      "extract_dir": "prismalens-0.5.7-win32-x64"
+      "url": "https://github.com/prismalens/prismalens/releases/download/v0.5.8/prismalens-0.5.8-win32-x64.zip",
+      "hash": "42050f90a7d9ed3eae278ab38bab7e2c4d20280ad5f47b8e1dde41d3bcd259e3",
+      "extract_dir": "prismalens-0.5.8-win32-x64"
     }
   },
   "bin": [
